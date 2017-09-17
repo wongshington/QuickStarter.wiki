@@ -15,7 +15,7 @@
         blurb: "much shorter description goes here",
         titleImage: "http://picture.com.jpg",
         projectRewards: [12, 13],
-        category: "Art"
+        category: "art"
       },
       2: {
         id: 2,
