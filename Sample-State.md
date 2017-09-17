@@ -14,7 +14,8 @@
         description: "Description, details, and lots of words will go here eventually",
         blurb: "much shorter description goes here",
         titleImage: "http://picture.com.jpg",
-        projectRewards: [12, 13]
+        projectRewards: [12, 13],
+        category: "Art"
       },
       2: {
         id: 2,
@@ -27,7 +28,8 @@
         description: "Description, details, and lots of words will go here eventually",
         blurb: "much shorter description goes here",
         titleImage: "http://picture.com.jpg",
-        projectRewards: [14, 15]
+        projectRewards: [14, 15],
+        category: "science"
       },
     },
     users: {
@@ -82,4 +84,5 @@
     }
   }
 }
+
 ~~~~
