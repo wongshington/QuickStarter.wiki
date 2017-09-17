@@ -1,1 +1,85 @@
-sample state
+**Sample State**
+~~~~
+{
+  entities: {
+    projects: {
+      1: {
+        id: 1,
+        title: "Project Title",
+        author_id: 3,
+        backers: 12,
+        fundingDeadline: 08-05-93,
+        fundingGoal: 9000,
+        totalFunded: 5000,
+        description: "Description, details, and lots of words will go here eventually",
+        blurb: "much shorter description goes here",
+        titleImage: "http://picture.com.jpg",
+        projectRewards: [12, 13]
+      },
+      2: {
+        id: 2,
+        title: "Project Title",
+        author_id: 4,
+        backers: 22,
+        fundingDeadline: 08-05-93,
+        fundingGoal: 2000,
+        totalFunded: 300,
+        description: "Description, details, and lots of words will go here eventually",
+        blurb: "much shorter description goes here",
+        titleImage: "http://picture.com.jpg",
+        projectRewards: [14, 15]
+      },
+    },
+    users: {
+      3: {
+        id: 3,
+        name: "author name",
+        email: "name@email.com",
+        img_url: "http://picture.com.jpg"
+      }
+      4: {
+        id: 4,
+        name: "author name",
+        email: "name@email.com",
+        img_url: "http://picture.com.jpg"
+      },
+      5: {
+        id: 5,
+        name: "author name",
+        email: "name@email.com",
+        img_url: "http://picture.com.jpg"
+      }
+    },
+    rewards: {
+      12: {
+          projectId: 1,
+          pledgeAmount: 25,
+          gift: "some gift goes here",
+          giftDescription: "what kinda gift is it?"
+          },
+      13: {
+          projectId: 2,
+          pledgeAmount: 50,
+          gift: "some gift goes here",
+          giftDescription: "what kinda gift is it?"
+          }
+    }
+  },
+  ui: {
+    projectDisplay: 2,
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    projectForm: ["Must fill out all project details"]
+  },
+  session: {
+    currentUser: {
+        id: 5,
+        name: "author name",
+        email: "name@email.com",
+        img_url: "http://picture.com.jpg"
+    }
+  }
+}
+~~~~
