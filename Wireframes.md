@@ -1,1 +1,1 @@
-filler text
+![](/wongshington/quickstarter/blob/master/assets/Demo%20Project%20Page.png)
