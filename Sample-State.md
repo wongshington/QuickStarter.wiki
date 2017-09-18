@@ -7,7 +7,7 @@
         id: 1,
         title: "Project Title",
         author_id: 3,
-        backers: 12,
+        backerCount: 12,
         fundingDeadline: 08-05-93,
         fundingGoal: 9000,
         totalFunded: 5000,
@@ -15,13 +15,13 @@
         blurb: "much shorter description goes here",
         titleImage: "http://picture.com.jpg",
         projectRewards: [12, 13],
-        category: "art"
+        category: "Art"
       },
       2: {
         id: 2,
         title: "Project Title",
         author_id: 4,
-        backers: 22,
+        backerCount: 22,
         fundingDeadline: 08-05-93,
         fundingGoal: 2000,
         totalFunded: 300,
@@ -35,21 +35,27 @@
     users: {
       3: {
         id: 3,
-        name: "author name",
+        username: "author username",
         email: "name@email.com",
-        img_url: "http://picture.com.jpg"
+        img_url: "http://picture.com.jpg",
+        backedProjects: [1],
+        ownProjects: [2]
       }
       4: {
         id: 4,
-        name: "author name",
+        username: "author username",
         email: "name@email.com",
-        img_url: "http://picture.com.jpg"
+        img_url: "http://picture.com.jpg",
+        backedProjects: [2],
+        ownProjects: [1]
       },
       5: {
         id: 5,
-        name: "author name",
+        username: "author username",
         email: "name@email.com",
-        img_url: "http://picture.com.jpg"
+        img_url: "http://picture.com.jpg",
+        backedProjects: [1],
+        ownProjects: [2]
       }
     },
     rewards: {
@@ -78,9 +84,11 @@
   session: {
     currentUser: {
         id: 5,
-        name: "author name",
+        username: "author username",
         email: "name@email.com",
-        img_url: "http://picture.com.jpg"
+        img_url: "http://picture.com.jpg",
+        backedProjects: [1],
+        ownProjects: [2]
     }
   }
 }
