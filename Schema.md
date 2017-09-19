@@ -49,6 +49,7 @@
 | backer_id       	| integer       	| not null, foreign key 	|
 | project_id      	| integer       	| not null, foreign key 	|
 | backed_amount   	| integer       	| not null              	|
+*joins table to link users(backer_id) and the projects(project_id) they support
 
 ## userRewards
 | **column name** 	| **data type** 	| **details**           	|
@@ -56,3 +57,5 @@
 | id              	| integer       	| not null, primary key 	|
 | backer_id       	| integer       	| not null, foreign key 	|
 | reward_id       	| integer       	| not null, foreign key 	|
+*joins table to link users(backer_id) and the rewards(reward_id) they've paid for
+
