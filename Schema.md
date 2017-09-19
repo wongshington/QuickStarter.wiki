@@ -41,3 +41,18 @@
 | created_at       | datetime      | not null                       |
 | updated_at       | datetime      | not null                       |
 * project_id references projects
+
+## projectSupporters
+| **column name** 	| **data type** 	| **details**           	|
+|-----------------	|---------------	|-----------------------	|
+| id              	| integer       	| not null, primary key 	|
+| backer_id       	| integer       	| not null, foreign key 	|
+| project_id      	| integer       	| not null, foreign key 	|
+| backed_amount   	| integer       	| not null              	|
+
+## userRewards
+| **column name** 	| **data type** 	| **details**           	|
+|-----------------	|---------------	|-----------------------	|
+| id              	| integer       	| not null, primary key 	|
+| backer_id       	| integer       	| not null, foreign key 	|
+| reward_id       	| integer       	| not null, foreign key 	|
