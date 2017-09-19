@@ -14,7 +14,7 @@
 | description      	| text          	| not null                       	|
 | title_image      	| string        	|                                	|
 | extra_image      	| string        	|                                      	|
-| category         	| string        	|                                	|
+| category         	| string        	| not null                               	|
 | created_at            | datetime              | not null                              |
 | updated_at            | datetime              | not null                              |
 * author_id references users
