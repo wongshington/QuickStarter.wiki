@@ -3,7 +3,7 @@ Welcome to the QuickStarter Wiki!
 
 # QuickStarter Proposal
 
-[QuickStarter](https://QuickStarter.com/) Live! (link doesn't work yet!)
+[QuickStarter](https://quick-starter.herokuapp.com/#/) Live!
 
 * [MVP List](/wongshington/quickstarter/wiki/MVP-List)
 * [Wireframes](/wongshington/quickstarter/wiki/Wireframes)
