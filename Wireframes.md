@@ -1,5 +1,5 @@
 ## Home Page
-![](/wongshington/quickstarter/blob/master/assets/Home%20Page.png)
+![Home Page](/wongshington/quickstarter/blob/master/assets/Home%20Page.png)
 
 ## Log In Page
 ![](/wongshington/quickstarter/blob/master/assets/Log%20In%20Page.png)
