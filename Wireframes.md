@@ -1,5 +1,5 @@
 ## Home Page
-![Home Page](/wongshington/quickstarter/Project_Assets/Home%20Page.png)
+![Home Page](http://res.cloudinary.com/quickstarter/image/upload/v1527637136/home_page_psiflb.png)
 
 ## Log In Page
 ![](/wongshington/quickstarter/blob/master/assets/Log%20In%20Page.png)
